@@ -16,7 +16,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 | Mobile/Android Lab Administration (ADB, rooting, Termux) | <a href="https://github.com/ishehzadanwar/android-soc-home-lab">Android SOC Home Lab</a> |
 | Linux Fundamentals & Command Line        | <a href="https://github.com/ishehzadanwar/android-soc-home-lab">Android SOC Home Lab</a> |
 
-<!--
+
 Uncomment as these are demonstrated with real project evidence (logs, screenshots, write-ups):
 
 | Skill                                         | Associated Project         |
@@ -27,7 +27,7 @@ Uncomment as these are demonstrated with real project evidence (logs, screenshot
 | Incident Response Planning and Execution      | <a href="LINK">SOC Automation Lab</a>|
 | Case Management with TheHive                  | <a href="LINK">SOC Automation Lab</a>|
 | Scripting and Automation for Threat Mitigation | <a href="LINK">SOC Automation Lab</a>|
--->
+
 
 ## Tools
 
@@ -40,7 +40,7 @@ Uncomment as these are demonstrated with real project evidence (logs, screenshot
     <img src="https://img.shields.io/badge/-Git-F05032?&style=for-the-badge&logo=git&logoColor=white" />
 </div>
 
-<!--
+
 Uncomment categories below as proficiency is demonstrated through real project work:
 
 ### Network
@@ -49,14 +49,14 @@ Uncomment categories below as proficiency is demonstrated through real project w
     <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
     <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
 </div>
-<!-- Skills: deep packet inspection, protocol analysis, IDS/IPS rule writing, signature-based attack detection -->
+ Skills: deep packet inspection, protocol analysis, IDS/IPS rule writing, signature-based attack detection 
 
 ### Endpoint
 <div>
     <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
 </div>
-<!-- Skills: endpoint telemetry review, host-based forensic triage, EDR alert investigation -->
+Skills: endpoint telemetry review, host-based forensic triage, EDR alert investigation 
 
 ### SIEM
 <div>
@@ -64,7 +64,7 @@ Uncomment categories below as proficiency is demonstrated through real project w
     <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
     <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
 </div>
-<!-- Skills: log ingestion/correlation, detection rule creation, KQL/SPL query writing, dashboarding -->
+ Skills: log ingestion/correlation, detection rule creation, KQL/SPL query writing, dashboarding 
 -->
 
 ## Certifications
@@ -73,9 +73,9 @@ Uncomment categories below as proficiency is demonstrated through real project w
 <a href="https://www.coursera.org/account/accomplishments/specialization/QGE9WYNIULFD"><img src="https://img.shields.io/badge/-Google%20Cybersecurity%20Certificate-4285F4?&style=for-the-badge&logo=google&logoColor=white" /></a>
 </div>
 
-<!-- Completed November 28, 2025 — 9 courses, verified via Coursera -->
+ Completed November 28, 2025 — 9 courses, verified via Coursera
 
-<!--
+
 Uncomment as each is earned and verified:
 
 <div>
@@ -85,15 +85,15 @@ Uncomment as each is earned and verified:
 <img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
 </div>
--->
+
 
 ## Projects
 
 - [Android SOC Home Lab](https://github.com/ishehzadanwar/android-soc-home-lab) — *In Progress*: A multi-device home lab built on Android hardware for hands-on SOC skill development. Modules: Lab Setup & Documentation, Reconnaissance, Traffic Analysis, Exploitation, Incident Response. First milestone (nmap reconnaissance scan between attacker and target devices) completed.
 
-<!--
+
 Add below as built:
 
 - [Detection Lab](LINK) — SIEM-based detection lab for log analysis and attack detection
 - [SOC Automation Lab](LINK) — SOAR-driven incident response automation using Shuffle and TheHive
--->
+
